@@ -1,0 +1,1 @@
+This is a sample landing page for a fictional charity bowling tournament for JHT.  All the graphics are from https://www.jht.com/.  The quote from JHT's founder, Jim Jardon, was from an article in Pulse 2.0 https://pulse2.com/precise-systems-acquires-jardon-howard-technologies-jht/.
